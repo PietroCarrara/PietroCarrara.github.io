@@ -6,6 +6,6 @@ tags:
   - Linux
 ---
 
-- Alugue uma máquina no galaxygate
-- Compre um domínio no registro.br
-- Edite as configurações e habilite o "modo acançado"
+- Alugue uma máquina na GalaxyGate.
+- Compre um domínio no Registro.br.
+- Edite as configurações e habilite o "modo avançado".

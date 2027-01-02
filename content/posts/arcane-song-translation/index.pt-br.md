@@ -1,5 +1,5 @@
 ---
-title: "Uma Prática Rápida de Chinês"
+title: "Um pouco de prática de chinês"
 date: 2023-06-25T09:00:47-03:00
 draft: true
 tags:
@@ -8,21 +8,21 @@ tags:
   - Tradução
 ---
 
-Faz algumas semanas que eu assisti *Arcane*, a animação que se passa no mundo de *League of Legends* produzida pelo estúdio francês [Fortiche](https://www.forticheprod.com/). Dizer que ela foi excelente seria um eufemismo: eu nem gosto de usar a palavra *série* pra descrever o que eu vi... *produção* parece mais correto. É, Arcane foi uma **produção**. Todos os aspectos -- da animação, da dublagem, da trilha sonora, das músicas-tema -- estavam individualmente perfeitos, e juntos eles formam uma **obra**.
+Faz algumas semanas que assisti a *Arcane*, a animação do estúdio francês [Fortiche](https://www.forticheprod.com/) que se passa no mundo de *League of Legends*. Dizer que foi excelente seria pouco. Eu nem gosto de usar a palavra *série* pra descrever o que vi... *produção* parece mais adequada. É, *Arcane* foi uma **produção**. A animação, a dublagem, a trilha sonora e as músicas-tema já eram perfeitas por si só. Juntas, formam uma **obra**.
 
-E falando de músicas-tema, o tema chinês cantado por [Eason Chan](https://en.wikipedia.org/wiki/Eason_Chan) fez um sucesso enorme em seu país de origem. Eu nem sabia da existência dessa música quando acabei de assistir a série; só fui descobrir quando o [clipe apareceu](https://www.youtube.com/watch?v=Hlp8XD0R5qo) nos meus recomendados do YouTube, assim como [versões com outros cantores](https://www.youtube.com/watch?v=Qq-KmtF_tg0). Acabou que eu gostei muito delas, e decidi fazer uma tentativa de tradução pra praticar meu chinês!
+Falando em músicas-tema, a que [Eason Chan](https://en.wikipedia.org/wiki/Eason_Chan) canta em chinês fez um sucesso enorme na China. Eu nem sabia que ela existia quando terminei a série. Só descobri quando o YouTube me recomendou o [clipe](https://www.youtube.com/watch?v=Hlp8XD0R5qo) e [versões de outros artistas](https://www.youtube.com/watch?v=Qq-KmtF_tg0). Gostei tanto delas que resolvi tentar traduzir a música pra praticar meu chinês!
 
 ## O Processo de Tradução
 
-Além de ter expandido meu vocabulário, foi divertido implementar suporte para pinyin aqui no blog, assim como o layout de textos lado-a-lado. Também foi bom descobrir o [dicionário da qianp.com](https://cidian.qianp.com/), que apesar de ser de chinês para chinês, é infinitamente mais completo que o [mdbg.net](https://www.mdbg.net/chinese/dictionary).
+Além de ampliar meu vocabulário, me diverti implementando o suporte a pinyin e a exibição de textos lado a lado aqui no blog. Também foi bom descobrir o [dicionário da qianp.com](https://cidian.qianp.com/), que, embora seja de chinês para chinês, é muito mais completo que o [mdbg.net](https://www.mdbg.net/chinese/dictionary).
 
-Para poder avaliar como eu me saí na tarefa, também decidi comparar meu resultado com o da [ANC613](https://genius.com/ANC613), chinesa, escorpiana e moderadora do genius.com. Fora as diferenças por licensa artística em nome de uma tradução mais natural, a maior delas foi eu ter traduzido "lugar selvagem" ao pé da letra, quando isso na verdade parece ser uma expressão para um lugar que não vale nada(?), do qual alguém não deveria se orgulhar de ter vindo. Deixei os erros na tradução por serem poucos e por motivos de registro. Espero que gostem da música tanto quanto eu!
+Pra avaliar como me saí, comparei minha tradução com a da [ANC613](https://genius.com/ANC613), chinesa, escorpiana e moderadora do Genius. Tirando as diferenças de licença artística pra deixar o texto mais natural, a maior diferença foi eu ter traduzido “lugar selvagem” ao pé da letra. A expressão parece se referir a um lugar sem valor, de onde ninguém se orgulharia de ter vindo. Como foram poucos os erros de tradução, deixei essas escolhas registradas. Espero que gostem da música tanto quanto eu!
 
 {{<figure src="audios/song.mp3" alt="Eason Chan cantando" />}}
 
 {{<translation>}}
   {{<ruby cue="1dōu​ 1shì​ 2yǒng​gǎn​ 1de​">}}都是勇敢的{{</ruby>}}||
-  São todos provas de sua coragem:~~
+  Tudo isso é prova de sua coragem:~~
 
   {{<ruby cue="1nǐ 2étóu 1de 2shāngkǒu 1nǐ 1de 2bùtóng 1nǐ 1fàn 1de 1cuò">}}你额头的伤口你的不同你犯的错{{</ruby>}}||
   suas feridas na testa, suas diferenças, todos os seus erros.~~
@@ -34,7 +34,7 @@ Para poder avaliar como eu me saí na tarefa, também decidi comparar meu result
   nem seus brinquedos quebrados, nem sua máscara, nem seu ego.~~
 
   {{<ruby cue="2tāmen 1shuō 1yào 2dàizhe 1guāng 2xùnfú 1měi 2yītóu 2guàishòu">}}他们说要带着光驯服每一头怪兽{{</ruby>}}||
-  Eles dizem trazer a luz, que precisam domar todos esses monstros.~~
+  Eles dizem que vão trazer a luz e que precisam domar todos esses monstros.~~
 
   {{<ruby cue="2tāmen 1shuō 1yào 1fèng 1hǎo 1nǐ 1de 1shāng 2méiyǒu 1rén 1ài 2xiǎochǒu">}}他们说要缝好你的伤没有人爱小丑{{</ruby>}}||
   Eles dizem para atar suas próprias feridas, pois ninguém ama a piada que você é.~~
@@ -88,10 +88,10 @@ Para poder avaliar como eu me saí na tarefa, também decidi comparar meu result
   Eles dizem “abandone sua raiva”,~~
 
   {{<ruby cue="2jiùxiàng 3cādiàole 2wūgòu">}}就像擦掉了污垢{{</ruby>}}||
-  como que para limpar a sujeira.~~
+  como se isso fosse limpar a sujeira.~~
 
   {{<ruby cue="2tāmen 1shuō 1yào 1shùn 2táijiē 2érshàng 1ér 2dàijià 1shì 2dītóu">}}他们说要顺台阶而上而代价是低头{{</ruby>}}||
-  Eles querem que eu siga os passos deles em direção ao topo de cabeça baixa.~~
+  Eles querem que eu siga os passos deles em direção ao topo, de cabeça baixa.~~
 
   {{<ruby cue="2nàjiù 1ràng 1wǒ 2bùkě 2chéngfēng">}}那就让我不可乘风{{</ruby>}}||
   Então me peça para ficar,~~
@@ -166,7 +166,7 @@ Para poder avaliar como eu me saí na tarefa, também decidi comparar meu result
   Você vai construir sua própria cidade~~
 
   {{<ruby cue="1zài 2fèixū 2zhīshàng">}}在废墟之上{{</ruby>}}||
-  sobre as ruinas desta.~~
+  sobre as ruínas desta.~~
 
   {{<ruby cue="1qù 1ma 1 1qù 1a 1 1yǐ 1zuì 2bēiwēi 1de 1mèng">}}去吗 去啊 以最卑微的梦{{</ruby>}}||
   Vamos? Vamos! Pelo mais simples dos sonhos!~~

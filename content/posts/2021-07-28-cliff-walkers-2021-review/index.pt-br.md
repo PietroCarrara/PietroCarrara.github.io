@@ -2,7 +2,7 @@
 title: "Review do Filme: Cliff Walkers (2021)"
 date: 2021-07-28T13:52:46-03:00
 poster: images/poster.jpg
-description: Cliff Walkers segue 4 espiões chineses tentando chegar na cidade dominada por japoneses de Harbin, onde devem aguardar por futuras instruções. No entanto, os fascistas estão cientes de seus planos.
+description: Cliff Walkers acompanha quatro espiões chineses que tentam chegar a Harbin, cidade sob controle japonês, onde devem aguardar novas instruções. No entanto, os fascistas estão cientes de seus planos.
 schema:
   type: "UserReview"
   custom:
@@ -18,18 +18,18 @@ tags:
   - Review
 ---
 
-**[Cliff Walkers](https://www.themoviedb.org/movie/639557-impasse)** segue 4 espiões chineses tentando chegar na cidade dominada por japoneses de Harbin, onde devem aguardar por futuras instruções. No entanto, os fascistas estão cientes de seus planos, e enviam seus próprios agentes para se infiltrar e sabotar a missão.
+**[Cliff Walkers](https://www.themoviedb.org/movie/639557-impasse)** acompanha quatro espiões chineses que tentam chegar a Harbin, cidade sob controle japonês, onde devem aguardar novas instruções. No entanto, os fascistas estão cientes de seus planos e enviam agentes para se infiltrar no grupo e sabotar a missão.
 
-Esse filme põe espiões para fazer aquilo que fazem de melhor: lidar com informações. A primeira cena mostra os protagonistas se dividindo em 2 grupos, sem rádios ou outras maneiras de estabelecer contato. Mais pra frente, um dos grupos descobre está sendo observado, e devem informar seus parceiros disso sem denunciar suas identidades. Numa outra cena, uma reunião deve ser marcada sem que os membros se encontrem. O desafio de enviar/receber informações é o motor que move o filme. Os japoneses suspeitam de um infiltrado, então eles tomam cuidado com quais informações são entregues a cada membro. O filme segue nesse vai-e-vem, alternando entre cenas seguindo as equipes japonesa e chinesa. Todos os personagens têm a mente afiada, e manobram bem para esconder ou extrair informações dos outros. A tensão começa aos 5 minutos e dura durante a sessão inteira. **É exatamente como deveria ser um filme de espiões**.
+Esse filme põe espiões pra fazer o que fazem de melhor: lidar com informações. Na primeira cena, os protagonistas se dividem em dois grupos, sem rádios ou outra maneira de estabelecer contato. Mais pra frente, um dos grupos descobre que está sendo observado e precisa avisar seus parceiros sem revelar a identidade de seus membros. Em outra cena, os espiões precisam marcar uma reunião sem se encontrar. O desafio de fazer a informação chegar às pessoas certas é o que move o filme. Os japoneses suspeitam de um infiltrado, então tomam cuidado com o que compartilham entre si. O filme alterna entre as equipes japonesa e chinesa. Todos os personagens têm a mente afiada e sabem como esconder ou arrancar informações dos outros. A tensão começa aos cinco minutos e se mantém até o fim. **É exatamente como deveria ser um filme de espionagem**.
 
 {{< figure src="images/cliff-walkers-1.jpg" alt="Uma espiã com um chapéu preto observando de um canto." >}}
-  Um sumário visual da atmosfera do filme.
+  Um resumo visual da atmosfera do filme.
 {{< /figure >}}
 
-Apesar de o roteirista dizer que esse é um filme onde espiões são "retratados como humanos com emoções", eu não consegui desenvolver laços com nenhum dos personagens. No entanto, eu não diria que isso é uma coisa ruim; pelo contrário: nos momentos em que os personagens falam de seu passado a situação é mais calma, diminuindo a emoção do filme. O filme faz bem em usar uma fração menor de sua duração (de 2 horas) para essa categoria de cena, deixando o resto para **seu o melhor aspecto: a tensão**.
+Apesar de o roteirista dizer que, no filme, os espiões são "retratados como humanos com emoções", eu não consegui me identificar com nenhum dos personagens. E acho que isso funciona a favor do filme. A tensão cede um pouco quando os personagens falam do passado, mas o filme faz bem em dedicar uma pequena parte de suas duas horas a essas cenas. Sobra mais tempo para **seu melhor aspecto: a tensão**.
 
-Infelizmente, eu não posso dizer que aproveitei o filme ao máximo. Houve momentos onde **eu não conseguia absorver novas informações rápido o suficiente**. Todos os personagens vestem roupas parecidas, o que dificulta distinguir entre eles. Isso leva a cenas onde você simplesmente não entende o que acabou de acontecer, e o que isso significa para a história. Um suplemento ótimo seria um *flowchart* de personagens/eventos.
+Infelizmente, não posso dizer que aproveitei o filme ao máximo. Houve momentos em que **eu não conseguia absorver novas informações rápido o suficiente**. Todos os personagens vestem roupas parecidas, o que dificulta distinguir um do outro. Em algumas cenas, você simplesmente não entende o que acabou de acontecer nem o que isso significa pra história. Um *flowchart* dos personagens e eventos seria um ótimo suplemento.
 
-Até onde consegui pesquisar, esse filme é, na verdade, a *prequel* da série de 2012 "悬崖" (*Cliff*) do mesmo roteirista, Quan Yongxian. Em uma [entrevista](https://inf.news/entertainment/bd5332246260958e06dc8ead644ec3da.html), ele disse que em 2015 já havia escrito o *script* para uma *prequel*, dividido em 60 episódios. **Se esse filme tivesse mesmo sido uma série --- ou até mesmo um livro ---, onde os eventos poderiam fluir em um ritmo mais agradável, teria absolutamente sido um *must-watch***.
+Pelo que consegui descobrir, esse filme é uma *prequel* da série de 2012 "悬崖" (*Cliff*), do mesmo roteirista, Quan Yongxian. Em uma [entrevista](https://inf.news/entertainment/bd5332246260958e06dc8ead644ec3da.html), ele disse que, em 2015, já havia escrito o roteiro da *prequel* como uma série de 60 episódios. **Se a história tivesse virado uma série --- ou até um livro --- e os eventos pudessem fluir num ritmo mais agradável, seria imperdível**.
 
-**Tudo considerado, é um ótimo filme, e eu recomendo a todos que têm interesse que o assistam**. Você provavelmente vai por vezes coçar a cabeça, e ter até vontade de voltar a reprodução um pouco para entender o que está acontecendo, mas o filme é muito bem aproveitado sem o supracitado *flowchart*.
+**No geral, é um ótimo filme e recomendo que quem se interessar assista**. Às vezes, você vai coçar a cabeça e talvez até queira voltar um pouco pra entender o que está acontecendo. Ainda assim, dá pra aproveitar bem o filme sem o *flowchart*.
